@@ -10,7 +10,7 @@ python = "^3.9"
 requests = "^2.26.0"
 SLPP = "^1.2.3"
 
-[tool.poetry.dev-dependencies]
+[tool.poetry.group.dev.dependencies]
 black = "^21.9b0"
 isort = "^5.9.3"
 
